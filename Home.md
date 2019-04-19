@@ -1,1 +1,1 @@
-Welcome to the django-admin-fieldoverride wiki!
+Where did my pages go?
